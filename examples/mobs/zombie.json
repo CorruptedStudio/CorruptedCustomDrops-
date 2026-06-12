@@ -1,0 +1,9 @@
+{
+  "entityType": "ZOMBIE",
+  "naturalDrops": false,
+  "naturalXp": false,
+  "xpMin": 5,
+  "xpMax": 6,
+  "dropMode": "PER_ITEM_CHANCE",
+  "drops": []
+}

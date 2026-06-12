@@ -1,0 +1,15 @@
+name: CorruptedCustomDrops
+version: '${version}'
+main: com.corruptedcustomdrops.CorruptedCustomDropsPlugin
+api-version: '1.21'
+author: CorruptedGamer
+description: Data-driven exact-item custom drops for mobs and blocks.
+commands:
+  ccd:
+    description: Manage CorruptedCustomDrops.
+    usage: /ccd
+    permission: corruptedcustomdrops.admin
+permissions:
+  corruptedcustomdrops.admin:
+    description: Allows access to all CorruptedCustomDrops commands and GUI.
+    default: op

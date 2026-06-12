@@ -1,0 +1,10 @@
+{
+  "material": "DIAMOND_ORE",
+  "silkTouch": false,
+  "naturalDrops": false,
+  "naturalXp": false,
+  "xpMin": 3,
+  "xpMax": 5,
+  "dropMode": "PER_ITEM_CHANCE",
+  "drops": []
+}
