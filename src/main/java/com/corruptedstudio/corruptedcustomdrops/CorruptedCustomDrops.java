@@ -4,6 +4,7 @@ import com.corruptedstudio.corruptedcustomdrops.command.CommandHandler;
 import com.corruptedstudio.corruptedcustomdrops.listener.BlockBreakListener;
 import com.corruptedstudio.corruptedcustomdrops.listener.EntityDeathListener;
 import com.corruptedstudio.corruptedcustomdrops.listener.InventoryClickListener;
+import com.corruptedstudio.corruptedcustomdrops.serializer.ItemStackSerializer;
 import com.corruptedstudio.corruptedcustomdrops.storage.StorageManager;
 import com.corruptedstudio.corruptedcustomdrops.gui.GuiManager;
 import com.corruptedstudio.corruptedcustomdrops.util.Logger;
@@ -20,6 +21,7 @@ public class CorruptedCustomDrops extends JavaPlugin {
     public void onEnable() {
         instance = this;
         Logger.setPlugin(this);
+        ItemStackSerializer.setPlugin(this);
         
         Logger.info("&b===================================================");
         Logger.info("&eCorruptedCustomDrops&b v" + getDescription().getVersion());
