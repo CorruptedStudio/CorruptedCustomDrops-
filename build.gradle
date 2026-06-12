@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group = 'com.corruptedstudio'
+version = '1.0.0'
+
+compileJava.options.encoding = 'UTF-8'
+targetCompatibility = JavaVersion.VERSION_21
+sourceCompatibility = JavaVersion.VERSION_21
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+    maven { url = 'https://repo.maven.apache.org/maven2' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.1-R0.1-SNAPSHOT'
+    implementation 'com.google.code.gson:gson:2.10.1'
+}
+
+tasks.register('buildJar') {
+    dependsOn(shadowJar)
+    doLast {
+        println "✓ JAR built: build/libs/${project.name}-${version}-all.jar"
+    }
+}
+
+shadowJar {
+    archiveClassifier.set('')
+    destinationDirectory.set(file('build/libs'))
+    
+    exclude 'META-INF/maven/**'
+    exclude 'META-INF/versions/**'
+}
+
+jar {
+    enabled = false
+    dependsOn shadowJar
+}

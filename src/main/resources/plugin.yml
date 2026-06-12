@@ -1,0 +1,24 @@
+name: CorruptedCustomDrops
+version: 1.0.0
+main: com.corruptedstudio.corruptedcustomdrops.CorruptedCustomDrops
+description: Data-driven custom drop system for mobs and blocks
+api-version: 1.21
+
+commands:
+  ccd:
+    description: Main command for CorruptedCustomDrops
+    usage: /ccd <action>
+    aliases:
+      - customdrops
+    permission: ccd.admin
+
+permissions:
+  ccd.admin:
+    description: Access all CorruptedCustomDrops commands
+    default: op
+  ccd.gui:
+    description: Use the GUI editor
+    default: op
+  ccd.reload:
+    description: Reload configurations
+    default: op

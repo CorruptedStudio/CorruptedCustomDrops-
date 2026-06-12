@@ -1,0 +1,18 @@
+# CorruptedCustomDrops Global Configuration
+
+# XP Handling Mode
+# Options: DROP_XP_ORBS, GIVE_XP_TO_PLAYER
+xp-mode: DROP_XP_ORBS
+
+# Global Silk Touch Default for Blocks
+# Options: true, false
+# Per-block config can override this
+silk-touch-default: false
+
+# Debug logging
+debug: false
+
+# Storage paths (relative to plugins/CorruptedCustomDrops/)
+storage:
+  mobs-folder: 'mobs'
+  blocks-folder: 'blocks'
